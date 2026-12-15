@@ -1,18 +1,6 @@
 # Pemrograman Visual
 #### Tugas Mata Kuliah Pemrograman Visual
-#### Dosen Pengampu: T. Henny Febriana Harumy, S.Kom., M.Kom.
-#### Tahun Ajaran: Genap 2021/2022
-#### Ilmu Komputer - Universitas Sumatera Utara
 
-# 
-**Nama: Andrew Benedictus Jamesie**  
-**NIM: 201401035**  
-**Kom: A**  
-
-# 
-# Table of Contents
-| Pertemuan | Judul | Project File |
-|:---------:|:-----:|:-------------|
 | 14 | [Koneksi Database (Ms Access)](#pertemuan-14-koneksi-database-microsoft-access-dengan-c "Koneksi Database Microsoft Access dengan C#")       | [[PV_14_KoneksiMsAccess]](/PV_14_KoneksiMsAccess "Project File Pertemuan 14") |
 | 13 | [TextBox Validation](#pertemuan-13-textbox-validation-database-sql-server-dengan-c "TextBox Validation, Database SQL Server dengan C#")       | [[PV_13_Kasir-TextBoxValidation]](/PV_13_Kasir-TextBoxValidation "Project File Pertemuan 13") |
 | 12 | [Kode Barang Otomatis](#pertemuan-12-kode-barang-otomatis-database-sql-server-dengan-c "Kode Barang Otomatis, Database SQL Server dengan C#") | [[PV_12_Kasir-KodeAutomatic]](/PV_12_Kasir-KodeAutomatic "Project File Pertemuan 12") |
